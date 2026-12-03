@@ -7,7 +7,7 @@ import {useFormState, useFormStatus} from 'react-dom';
 const SubmitButton = () => {
   const {pending} = useFormStatus();
   return (
-    <button className={buttonStyle} type='submit' disabled={pending}>
+    <button className={`mc-button ${buttonStyle}`} type='submit' disabled={pending}>
       {pending ? 'Submitting...' : 'Submit'}
     </button>
   );
@@ -20,14 +20,14 @@ const Form = () => {
       {message && <p className='text-red-500'>{message}</p>}
       <h2 className='text-2xl capitalize mb-4'>Form</h2>
       <input
-        className={inputStyle}
+        className={`mc-field ${inputStyle}`}
         type='text'
         name='firstname'
         defaultValue={'peter'}
         required
       />
       <input
-        className={inputStyle}
+        className={`mc-field ${inputStyle}`}
         type='text'
         name='lastname'
         defaultValue={'smith'}

@@ -1,3 +1,4 @@
+import 'micro-cues/ui.css'
 import './globals.css'
 import NavBar from '@/components/NavBar'
 import type {Metadata} from 'next';
